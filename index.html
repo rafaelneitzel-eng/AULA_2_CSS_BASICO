@@ -1,0 +1,153 @@
+<!DOCTYPE html> <!--prepara o navegador para processar html-->
+<html lang="pt-br">
+   <head> <!--Passagem de metadados e não aparece pro usuário-->
+       <meta charset="utf-8">
+       <meta name="Viewport" content="width=devide-width, initial-scale=1"> <!--ajusta o tamanho certo para pc, tablet e celular-->
+       <title>Site do Batman</title> <!--Título do Website-->
+       <style>
+           * {  
+               box-sizing: border-box;
+           }
+
+           body {
+            margin: 0;
+            color: whitesmoke;
+            background-color: black;
+            font-family: system-ui, Arial, sans-serif;
+            line-height: 1.2;
+           }
+
+           .container{
+               width: 900px;
+               margin: 0 auto;
+               padding: 10px;
+           }
+
+           .box {
+            background: rgb(0, 0, 0, 0.75);
+            border: 1px solid rgba(240, 240, 255, 0.35);
+            border-radius: 12px;
+            padding: 14px;
+            margin-bottom: 12px;
+           }
+
+           h1, h2 {
+              color: rgb(255, 221, 0);
+              margin: 0 0 15px;
+           }
+
+           .subtitulo {
+            margin: 0;
+            color:#d1d5db;
+           }
+
+           p {
+            color: gray;
+           }
+
+           #apresentacao {
+            border-left: 8px solid rgb(255, 221, 0);
+           }
+
+           .nav {
+              list-style: none;
+              margin: 0;
+              padding: 0;
+              display: flex;
+              gap: 10px;
+              flex-wrap: nowrap;
+           }
+
+           .nav-link{
+            display:inline;
+            text-decoration: none;
+            color: black;
+            background: rgb(255, 221, 0);
+            padding: 8px 10px;
+            border-radius: 10px;
+            font-weight: 700;
+           }
+
+           .nav-link:hover{
+            background: rgb(255, 200, 0);
+           }
+
+           .gallery {
+            height: 250px;
+            width: 250px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: nowrap;
+           }
+           .bat-img{
+            width: 250px;
+            height: 250px;
+            border: 2px solid aliceblue;
+            border-radius: 10px;
+           }
+
+           footer p {
+            color: rgb(233, 21, 187);
+            margin: 6px 0 0; 
+           }
+
+           .link {
+            color: rgb(255, 221, 0);
+            text-decoration: none;
+           }
+
+           .link:hover{
+            text-decoration: underline;
+           }
+       </style> <!-- * -> Seletor(global); box-sizing -> propriedade-->
+   </head> <!--nav = tag html; .nav = classe; #nav = id-->
+  <body id="topo">
+    <div class="container" id="pagina">
+       <header class="box" id="cabecalho">
+          <div class="header-interno">
+             <h1 class="titulo">Site do Batman</h1>
+             <p class="subtitulo">
+                Gothan City: <strong>vigilância</strong>, <em>estratégia</em> e tecnologia.
+             </p>
+          </div>
+       </header>
+
+       <nav class="box" id="menu">
+           <ul class="nav">
+            <li><a class="nav-link" href="#apresentacao">Quem é?</a></li>
+            <li><a class="nav-link" href="#galeria">Galeria</a></li>
+            <li><a class="nav-link" href="#rodape">Rodapé</a></li>
+           </ul>
+       </nav>
+       <main id="conteudo">
+        <section class="box" id="apresentacao">
+            <h2>Quem é o Batman?</h2>
+            <p>
+                Batman (Bruce Wayne) é um personagem da DC Comics e atua como justiceiro (sem ninguém ter pedido isso a ele) de Gotham. Ele não tem superpoderes: sua força está em <strong>treinamento</strong>, <em>tecnologia</em> e riqueza (muita riqueza).
+            </p>
+            <p>
+                Em várias histórias, Gotham representa problemas sociais: desigualdade, corrupção e violência urbana. Alguns quadrinhos usam o Batman como forma de <strong>critica social</strong>, mostrando como falhas nas instituições, interesses econômicos e autoritarismo afetam principalmente quem tem menos direitos e oportunidades.
+            </p>
+        </section>
+
+        <section class="box" id="galeria">
+            <h2>Galeria</h2>
+            <div class="gallery" id="galeria-imagens">
+            <img class="bat-img" src="batman1.webp" alt="Batman sigma.">
+            <img class="bat-img" src="batman3.jpg" alt="Batman simbolo.">
+            <img class="bat-img" src="batman2.jfif" alt="Batman lego.">
+            </div>
+        </section>
+       </main>
+
+       <footer class="box" id="rodape">
+        <p>
+            <a class="link" href="#topo">Topo</a>
+        </p>
+        <p>
+            Exemplo de website para treino de HTML e CSS.
+        </p>
+       </footer>
+    </div>
+  </body>
+</html>
